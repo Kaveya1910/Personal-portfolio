@@ -1,158 +1,551 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kaveya K | Full Stack Developer Portfolio</title>
-<meta name="description" content="Portfolio of Kaveya K, a Full Stack Developer from Chennai skilled in React.js, Node.js, Express.js and MySQL.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaveya K — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Kaveya K, a Full Stack Developer from Chennai skilled in React.js, Node.js, Express.js and MySQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="progress"></div>
-<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div id="progress" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
-<header id="nav">
-  <a href="#home" class="logo">Kaveya<span>.</span></a>
-  <button id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
-  <nav id="links">
-    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
-    <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a>
-    <a href="#contact" class="cta"><i class="fa-solid fa-paper-plane"></i> Contact</a>
-    <button id="theme" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
-  </nav>
-</header>
+  <header id="nav" class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="logo">Kaveya <em>K.</em></a>
 
-<main>
-<section id="home" class="hero">
-  <div class="hero-text reveal">
-    <p class="hello">👋 Hello, I'm</p>
-    <h1>Kaveya <span class="grad">K</span></h1>
-    <h2><span id="typed"></span><span class="cursor">|</span></h2>
-    <p class="lead">Computer Science graduate from Chennai who builds fast, responsive web apps with React, Node.js, Express and MySQL. Backend internship experience, shipped projects, ready to join immediately.</p>
-    <div class="btns">
-      <a class="btn primary" href="#projects">View Projects <i class="fa-solid fa-arrow-right"></i></a>
-      <a class="btn ghost" href="assets/Kaveya_K_Full_Stack_Developer_Resume.pdf" download><i class="fa-solid fa-download"></i> Resume</a>
+      <nav id="links" class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme" class="icon-btn" aria-label="Toggle color theme" title="Toggle theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <a href="#contact" class="nav-cta">Let's Connect</a>
+        <button id="menu" class="icon-btn menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="links">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
-    <div class="social">
-      <a href="https://github.com/Kaveya1910" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-      <a href="https://linkedin.com/in/kaveya-krishnan10" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="mailto:k.kaveya10@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      <a href="tel:+916374281187" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-stagger">
+            <span class="eyebrow-dot"></span>
+            Chennai, India &middot; Available for Full Stack &amp; Frontend Roles
+          </p>
+
+          <h1 class="hero-title hero-stagger">
+            Kaveya <em>K.</em>
+          </h1>
+
+          <p class="hero-role hero-stagger">
+            <span id="typed">Full Stack Developer</span><span class="type-caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-lead hero-stagger">
+            Computer Science graduate from Chennai who builds fast, responsive web applications with React, Node.js, Express, and MySQL. Combining backend internship experience with an eye for clean, user-friendly interfaces.
+          </p>
+
+          <div class="hero-actions hero-stagger">
+            <a class="btn btn-primary" href="#projects">
+              <span>View My Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="btn btn-secondary" href="#contact">
+              <span>Let's Connect</span>
+            </a>
+            <a class="btn btn-text" href="assets/Kaveya_K_Full_Stack_Developer_Resume.pdf" download>
+              <i class="fa-solid fa-arrow-down"></i>
+              <span>Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials hero-stagger">
+            <a href="https://github.com/Kaveya1910" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/kaveya-krishnan10" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:k.kaveya10@gmail.com" aria-label="Email">
+              <i class="fa-regular fa-envelope"></i>
+              <span>Email</span>
+            </a>
+            <a href="tel:+916374281187" aria-label="Phone">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 63742 81187</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap hero-stagger">
+          <div class="portrait-frame">
+            <div class="portrait-accent" aria-hidden="true"></div>
+            <figure class="portrait-figure">
+              <img src="assets/profile.png" alt="Portrait of Kaveya K, Full Stack Developer">
+            </figure>
+          </div>
+          <div class="portrait-caption">
+            <span>01 / Portrait</span>
+            <span>Full Stack &amp; Frontend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 &mdash; About</span>
+          <h2 class="section-title">Crafting thoughtful interfaces, backed by <em>reliable</em> systems.</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-quote reveal">
+            <blockquote>
+              &ldquo;I enjoy turning ideas into clean, user-friendly interfaces and connecting them to secure, well-designed backends.&rdquo;
+            </blockquote>
+            <span class="quote-meta">B.Sc. Computer Science &middot; Class of 2025</span>
+          </div>
+
+          <div class="about-body reveal">
+            <p>
+              I'm a B.Sc. Computer Science graduate (2025) with a Full Stack Web Development certification and a strong passion for frontend engineering. My focus lies at the intersection of crisp visual hierarchy and dependable server-side architecture.
+            </p>
+            <p>
+              I recently completed a 4-month backend internship working on an HR and payroll platform, and built LeaveLoop, a deployed leave management system powered by REST APIs and JWT authentication. I'm seeking an entry-level Full Stack or Frontend developer role where I can keep learning and ship meaningful features.
+            </p>
+
+            <div class="stats-strip">
+              <div class="stat-item">
+                <strong class="stat-num" data-n="4">0</strong>
+                <span class="stat-label">Months Internship</span>
+              </div>
+              <div class="stat-item">
+                <strong class="stat-num" data-n="3">0</strong>
+                <span class="stat-label">Projects Live</span>
+              </div>
+              <div class="stat-item">
+                <strong class="stat-num" data-n="2025">0</strong>
+                <span class="stat-label">B.Sc. CS Graduate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 &mdash; Expertise</span>
+          <h2 class="section-title">Technical <em>Capabilities</em></h2>
+        </div>
+
+        <div class="skills-editorial">
+          <div class="skill-group reveal">
+            <div class="skill-group-head">
+              <i class="fa-regular fa-window-restore"></i>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-list">
+              <li>React.js</li>
+              <li>JavaScript ES6+</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Bootstrap 5</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-head">
+              <i class="fa-solid fa-server"></i>
+              <h3>Backend</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>REST APIs</li>
+              <li>JWT &amp; bcrypt</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-head">
+              <i class="fa-solid fa-database"></i>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>SQL basics</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-head">
+              <i class="fa-solid fa-sliders"></i>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Postman</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 &mdash; Experience</span>
+          <h2 class="section-title">Professional <em>Journey</em></h2>
+        </div>
+
+        <div class="timeline-editorial">
+          <article class="timeline-entry reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span>Jun 2026 &ndash; Oct 2026</span>
+              <small>4 Months &middot; Internship</small>
+            </div>
+            <div class="timeline-details">
+              <h3>Backend Developer Intern</h3>
+              <h4>CAFS InfoTech Pvt. Ltd., Chennai</h4>
+              <p>
+                Worked on <strong>liteHRM</strong>, an HR and payroll management platform, building backend modules with Node.js, Express.js, and MySQL, and testing REST APIs with Postman.
+              </p>
+              <div class="editorial-tags">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MySQL</span>
+                <span>Postman</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 &mdash; Selected Work</span>
+          <h2 class="section-title">Featured <em>Projects</em></h2>
+        </div>
+
+        <div class="projects-editorial">
+          <!-- Featured Full-Width Project -->
+          <article class="project-row project-featured reveal">
+            <div class="project-preview preview-leaveloop" aria-hidden="true">
+              <div class="preview-inner">
+                <div class="mock-topbar">
+                  <span></span><span></span><span></span>
+                  <small>leaveloop-lev2.onrender.com</small>
+                </div>
+                <div class="mock-body">
+                  <div class="mock-sidebar">
+                    <div class="mock-brand">LeaveLoop</div>
+                    <div class="mock-nav-item active">Overview</div>
+                    <div class="mock-nav-item">Leave Requests</div>
+                    <div class="mock-nav-item">Team Calendar</div>
+                    <div class="mock-nav-item">Approvals</div>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-heading">
+                      <span class="mock-pill">JWT Secured</span>
+                      <strong>Employee Leave Portal</strong>
+                    </div>
+                    <div class="mock-cards">
+                      <div class="mock-stat"><span>Annual Balance</span><b>12 Days</b></div>
+                      <div class="mock-stat accent"><span>Pending Review</span><b>03</b></div>
+                    </div>
+                    <div class="mock-list">
+                      <div class="mock-line"><span>Casual Leave &middot; 2 Days</span><em>Approved</em></div>
+                      <div class="mock-line"><span>Medical Leave &middot; 1 Day</span><em>Verified</em></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="project-role">Full Stack Developer</span>
+              </div>
+              <h3>LeaveLoop</h3>
+              <p class="project-subtitle">Employee Leave Management System</p>
+              <p class="project-desc">
+                Digitizes leave application, approval, and tracking with role-based access control, secure JWT authentication, and a structured MySQL database.
+              </p>
+              <div class="editorial-tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MySQL</span>
+                <span>JWT</span>
+              </div>
+              <div class="project-links">
+                <a href="https://leaveloop-lev2.onrender.com/" target="_blank" rel="noopener" class="link-editorial">
+                  <span>Live Preview</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/Kaveya1910/LeaveLoop" target="_blank" rel="noopener" class="link-editorial">
+                  <span>Source Code</span>
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Asymmetrical Two-Column Projects -->
+          <div class="projects-pair">
+            <article class="project-row project-compact reveal">
+              <div class="project-preview preview-travel" aria-hidden="true">
+                <div class="preview-inner">
+                  <div class="mock-topbar">
+                    <span></span><span></span><span></span>
+                    <small>travel-and-tourism</small>
+                  </div>
+                  <div class="mock-travel-body">
+                    <div class="mock-travel-hero">
+                      <span class="mock-pill">10+ Destinations</span>
+                      <strong>Curated Escapes</strong>
+                    </div>
+                    <div class="mock-travel-grid">
+                      <div class="mock-dest"><span>01</span><b>Kyoto</b></div>
+                      <div class="mock-dest"><span>02</span><b>Amalfi</b></div>
+                      <div class="mock-dest"><span>03</span><b>Santorini</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">02</span>
+                  <span class="project-role">Frontend &amp; API Integration</span>
+                </div>
+                <h3>Travel &amp; Tourism</h3>
+                <p class="project-subtitle">Dynamic Booking Interface</p>
+                <p class="project-desc">
+                  Browse and filter 10+ destinations in real time, powered by live data from REST API calls and a smooth animated interface.
+                </p>
+                <div class="editorial-tags">
+                  <span>JavaScript</span>
+                  <span>Bootstrap</span>
+                  <span>REST API</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://kaveya1910.github.io/travel-and-toursim-website-main/" target="_blank" rel="noopener" class="link-editorial">
+                    <span>Live Preview</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                  <a href="https://github.com/Kaveya1910/travel-and-toursim-website-main" target="_blank" rel="noopener" class="link-editorial">
+                    <span>Source Code</span>
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-row project-compact project-offset reveal">
+              <div class="project-preview preview-portfolio" aria-hidden="true">
+                <div class="preview-inner">
+                  <div class="mock-topbar">
+                    <span></span><span></span><span></span>
+                    <small>kaveya-portfolio</small>
+                  </div>
+                  <div class="mock-portfolio-body">
+                    <span class="mock-serif-monogram">K.</span>
+                    <div class="mock-portfolio-lines">
+                      <strong>Editorial Identity</strong>
+                      <small>HTML5 &middot; CSS3 &middot; JavaScript</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">03</span>
+                  <span class="project-role">Design &amp; Frontend</span>
+                </div>
+                <h3>Personal Portfolio</h3>
+                <p class="project-subtitle">This Website</p>
+                <p class="project-desc">
+                  A fully responsive, mobile-first portfolio with refined editorial typography, dark and light themes, and smooth scroll interactions.
+                </p>
+                <div class="editorial-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://kaveya1910.github.io/Personal-portfolio/" target="_blank" rel="noopener" class="link-editorial">
+                    <span>Live Preview</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                  <a href="https://github.com/Kaveya1910/Personal-portfolio" target="_blank" rel="noopener" class="link-editorial">
+                    <span>Source Code</span>
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 &mdash; Education</span>
+          <h2 class="section-title">Academic <em>Foundation</em></h2>
+        </div>
+
+        <div class="edu-list">
+          <div class="edu-row reveal">
+            <span class="edu-period">Pursuing</span>
+            <div class="edu-main">
+              <h3>MCA (Distance)</h3>
+              <p>University of Madras</p>
+            </div>
+            <span class="edu-badge">Postgraduate</span>
+          </div>
+
+          <div class="edu-row reveal">
+            <span class="edu-period">2022 &ndash; 2025</span>
+            <div class="edu-main">
+              <h3>B.Sc. Computer Science</h3>
+              <p>Anna Adarsh College for Women, Chennai</p>
+            </div>
+            <span class="edu-badge">72%</span>
+          </div>
+
+          <div class="edu-row reveal">
+            <span class="edu-period">Certification</span>
+            <div class="edu-main">
+              <h3>Full Stack Web Development</h3>
+              <p>Code 99 IT Academy</p>
+            </div>
+            <span class="edu-badge">Certified</span>
+          </div>
+
+          <div class="edu-row reveal">
+            <span class="edu-period">2021 &ndash; 2022</span>
+            <div class="edu-main">
+              <h3>HSC</h3>
+              <p>TST Rajah Girls Matric. HSS</p>
+            </div>
+            <span class="edu-badge">79%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro reveal">
+            <span class="section-index">06 &mdash; Get In Touch</span>
+            <h2 class="contact-headline">
+              Let's build something <em>remarkable</em> together.
+            </h2>
+            <p class="contact-lead">
+              Open to entry-level Full Stack and Frontend developer opportunities. Feel free to reach out for collaborations, roles, or a quick conversation.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:k.kaveya10@gmail.com">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">k.kaveya10@gmail.com</span>
+              </a>
+              <a href="tel:+916374281187">
+                <span class="detail-label">Phone</span>
+                <span class="detail-value">+91 63742 81187</span>
+              </a>
+              <div class="detail-row">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Chennai, Tamil Nadu</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/Kaveya1910" target="_blank" rel="noopener">
+                <i class="fa-brands fa-github"></i>
+                <span>github.com/Kaveya1910</span>
+              </a>
+              <a href="https://linkedin.com/in/kaveya-krishnan10" target="_blank" rel="noopener">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>linkedin.com/in/kaveya-krishnan10</span>
+              </a>
+            </div>
+          </div>
+
+          <form id="form" class="contact-form reveal">
+            <div class="field">
+              <label for="fn">Your Name</label>
+              <input id="fn" type="text" placeholder="Kavi" required>
+            </div>
+            <div class="field">
+              <label for="fe">Your Email</label>
+              <input id="fe" type="email" placeholder="kavi@example.com" required>
+            </div>
+            <div class="field">
+              <label for="fm">Message</label>
+              <textarea id="fm" rows="4" placeholder="Tell me about your team or project..." required></textarea>
+            </div>
+            <button class="btn btn-primary submit-btn" type="submit">
+              <span>Send Message</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yr"></span> Kaveya K &middot; Built with HTML, CSS &amp; JavaScript</p>
+      <a href="#home" id="top" class="back-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
     </div>
-  </div>
-  <div class="hero-art reveal">
-    <div class="ring"><div class="photo">
-      <span class="initial">K</span>
-      <img src="assets/profile.png" alt="Kaveya K" onerror="this.remove()">
-    </div></div>
-    <span class="chip c1"><i class="fa-brands fa-react"></i> React</span>
-    <span class="chip c2"><i class="fa-brands fa-node-js"></i> Node.js</span>
-    <span class="chip c3"><i class="fa-solid fa-database"></i> MySQL</span>
-    <span class="chip c4"><i class="fa-brands fa-js"></i> JavaScript</span>
-  </div>
-</section>
+  </footer>
 
-<section id="about">
-  <h2 class="title reveal">About <span class="grad">Me</span></h2>
-  <div class="about reveal">
-    <p>I'm a B.Sc. Computer Science graduate (2025) with a Full Stack Web Development certification and a passion for frontend engineering. I enjoy turning ideas into clean, user-friendly interfaces and connecting them to secure, well-designed backends.</p>
-    <p>I recently completed a 4-month backend internship on an HR and payroll platform, and built LeaveLoop, a deployed leave management system with REST APIs and JWT authentication. I'm looking for an entry-level Full Stack or Frontend developer role where I can keep learning and ship real features.</p>
-    <div class="stats">
-      <div><b data-n="4">0</b><span>Months internship</span></div>
-      <div><b data-n="3">0</b><span>Projects live</span></div>
-      <div><b data-n="2025">0</b><span>B.Sc. CS graduate</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <h2 class="title reveal">My <span class="grad">Skills</span></h2>
-  <div class="grid skills">
-    <div class="card reveal"><h3><i class="fa-solid fa-palette"></i> Frontend</h3>
-      <ul><li><i class="fa-brands fa-react"></i>React.js</li><li><i class="fa-brands fa-js"></i>JavaScript ES6+</li><li><i class="fa-brands fa-html5"></i>HTML5</li><li><i class="fa-brands fa-css3-alt"></i>CSS3</li><li><i class="fa-brands fa-bootstrap"></i>Bootstrap 5</li><li><i class="fa-solid fa-wind"></i>Tailwind CSS</li></ul></div>
-    <div class="card reveal"><h3><i class="fa-solid fa-server"></i> Backend</h3>
-      <ul><li><i class="fa-brands fa-node-js"></i>Node.js</li><li><i class="fa-solid fa-bolt"></i>Express.js</li><li><i class="fa-solid fa-plug"></i>REST APIs</li><li><i class="fa-solid fa-lock"></i>JWT &amp; bcrypt</li></ul></div>
-    <div class="card reveal"><h3><i class="fa-solid fa-database"></i> Database</h3>
-      <ul><li><i class="fa-solid fa-database"></i>MySQL</li><li><i class="fa-solid fa-leaf"></i>MongoDB</li><li><i class="fa-solid fa-table"></i>SQL basics</li></ul></div>
-    <div class="card reveal"><h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h3>
-      <ul><li><i class="fa-brands fa-git-alt"></i>Git</li><li><i class="fa-brands fa-github"></i>GitHub</li><li><i class="fa-solid fa-paper-plane"></i>Postman</li><li><i class="fa-solid fa-code"></i>VS Code</li></ul></div>
-  </div>
-</section>
-
-<section id="experience">
-  <h2 class="title reveal">Work <span class="grad">Experience</span></h2>
-  <div class="timeline">
-    <div class="tl reveal"><span class="dot"></span>
-      <small>Jun 2026 – Oct 2026</small>
-      <h3>Backend Developer Intern</h3><h4>CAFS InfoTech Pvt. Ltd., Chennai</h4>
-      <p>Worked on liteHRM, an HR and payroll management platform, building backend modules with Node.js, Express.js and MySQL, and testing REST APIs with Postman.</p></div>
-  </div>
-</section>
-
-<section id="projects">
-  <h2 class="title reveal">Featured <span class="grad">Projects</span></h2>
-  <div class="grid projects">
-    <article class="card proj reveal">
-      <div class="thumb t1"><i class="fa-solid fa-calendar-check"></i><img src="assets/leaveloop.png" alt="" onerror="this.remove()"></div>
-      <h3>LeaveLoop</h3><p class="sub">Employee Leave Management System</p>
-      <p>Digitizes leave application, approval and tracking with role-based access, secure JWT login and a MySQL database.</p>
-      <div class="tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span></div>
-      <div class="links"><a href="https://leaveloop-lev2.onrender.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a><a href="https://github.com/Kaveya1910/LeaveLoop" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a></div>
-    </article>
-    <article class="card proj reveal">
-      <div class="thumb t2"><i class="fa-solid fa-plane-departure"></i><img src="assets/travel.png" alt="" onerror="this.remove()"></div>
-      <h3>Travel &amp; Tourism</h3><p class="sub">Dynamic booking interface</p>
-      <p>Browse and filter 10+ destinations in real time, with live data from REST API calls and a smooth animated UI.</p>
-      <div class="tags"><span>JavaScript</span><span>Bootstrap</span><span>REST API</span></div>
-      <div class="links"><a href="https://kaveya1910.github.io/travel-and-toursim-website-main/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a><a href="https://github.com/Kaveya1910/travel-and-toursim-website-main" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a></div>
-    </article>
-    <article class="card proj reveal">
-      <div class="thumb t3"><i class="fa-solid fa-user-astronaut"></i><img src="assets/portfolio.png" alt="" onerror="this.remove()"></div>
-      <h3>Personal Portfolio</h3><p class="sub">This website</p>
-      <p>A fully responsive, mobile-first portfolio with animations, dark and light themes and smooth scrolling.</p>
-      <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-      <div class="links"><a href="https://kaveya1910.github.io/Personal-portfolio/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a><a href="https://github.com/Kaveya1910/Personal-portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a></div>
-    </article>
-  </div>
-</section>
-
-<section id="education">
-  <h2 class="title reveal">My <span class="grad">Education</span></h2>
-  <div class="grid edu">
-    <div class="card reveal"><i class="fa-solid fa-graduation-cap"></i><h3>B.Sc. Computer Science</h3><p>Anna Adarsh College for Women, Chennai</p><span class="pill">2022 – 2025 · 72%</span></div>
-    <div class="card reveal"><i class="fa-solid fa-laptop-code"></i><h3>Full Stack Web Development</h3><p>Code 99 IT Academy</p><span class="pill">Certification</span></div>
-    <div class="card reveal"><i class="fa-solid fa-book-open"></i><h3>HSC</h3><p>TST Rajah Girls Matric. HSS</p><span class="pill">2021 – 2022 · 79%</span></div>
-    <div class="card reveal"><i class="fa-solid fa-user-graduate"></i><h3>MCA (Distance)</h3><p>University of Madras</p><span class="pill">Pursuing</span></div>
-  </div>
-</section>
-
-<section id="contact">
-  <h2 class="title reveal">Get In <span class="grad">Touch</span></h2>
-  <div class="contact reveal">
-    <div class="info">
-      <p>Open to entry-level Full Stack and Frontend roles. Let's build something great together.</p>
-      <a href="mailto:k.kaveya10@gmail.com"><i class="fa-solid fa-envelope"></i> k.kaveya10@gmail.com</a>
-      <a href="tel:+916374281187"><i class="fa-solid fa-phone"></i> +91 63742 81187</a>
-      <a href="#contact"><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu</a>
-      <a href="https://github.com/Kaveya1910" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> github.com/Kaveya1910</a>
-      <a href="https://linkedin.com/in/kaveya-krishnan10" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> linkedin.com/in/kaveya-krishnan10</a>
-    </div>
-    <form id="form">
-      <input id="fn" placeholder="Your name" required>
-      <input id="fe" type="email" placeholder="Your email" required>
-      <textarea id="fm" rows="5" placeholder="Your message" required></textarea>
-      <button class="btn primary" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
-    </form>
-  </div>
-</section>
-</main>
-
-<footer>© <span id="yr"></span> Kaveya K · Built with HTML, CSS &amp; JavaScript</footer>
-<a href="#home" id="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
